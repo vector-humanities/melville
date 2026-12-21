@@ -2,6 +2,10 @@
 
 Changes to the research bench. The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`); this file records the versions published, newest first.
 
+## Unreleased (0.4.32)
+
+- **On bench-kit 1.9.17** (from 1.9.8): the Library's card catalogue is a Zettelkasten, with a keyword index after Luhmann's; Book's toolbar has a box to go to a leaf by its name, and a divider before Notes; ⚙ Settings ▸ Colour theme adds Lens and Lens, dark; a dark theme chosen on this light bench no longer leaves its menus white; the Library's preview card gives its image's size again. The rest of 1.9.9–1.9.16 is for translation benches.
+
 ## Unreleased (0.4.31)
 
 - **README and the tour brought up to date:** the README describes the Book's stages and Every revision, the link between a line and its place on the leaf (with the corner and margin notes), the leaves transcribed elsewhere, the Library, the preview card and its portrait's credit, and how the tests and publishing work. The welcome tour has a stop on the manuscript in Book (six stops).
