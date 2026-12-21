@@ -2,6 +2,10 @@
 
 Changes to the research bench. The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`); this file records the versions published, newest first.
 
+## Unreleased (0.4.35)
+
+- **On bench-kit 1.9.19:** the Zettelkasten's Browse by row is one line, with the Keyword index button after the pills; its share link is shorter (links made by 1.9.18 still open).
+
 ## Unreleased (0.4.34)
 
 - **The Zettelkasten's index leaves out the harvest's tags:** `openalex-fulltext` (1,579 works) and `openalex-abstract` (284) say how a work was found, and they were the index's first and seventh keywords. `library.keywordsSkip: [/^openalex-/]` in `js/config.js` leaves them out of the index; the 1,863 records keep the tags. The index now opens on criticism (848).
