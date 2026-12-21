@@ -2,6 +2,10 @@
 
 Changes to the research bench. The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`); this file records the versions published, newest first.
 
+## Unreleased (0.4.33)
+
+- **On bench-kit 1.9.18:** in the Library's Zettelkasten, Share gives a link that opens the drawers and the box at the same keyword with the same cards followed; the box is headed "Zettelkasten (keyword index)"; each author is a keyword of their own, one keyword however the name is written (initials are not matched to full names).
+
 ## Unreleased (0.4.32)
 
 - **On bench-kit 1.9.17** (from 1.9.8): the Library's card catalogue is a Zettelkasten, with a keyword index after Luhmann's; Book's toolbar has a box to go to a leaf by its name, and a divider before Notes; ⚙ Settings ▸ Colour theme adds Lens and Lens, dark; a dark theme chosen on this light bench no longer leaves its menus white; the Library's preview card gives its image's size again. The rest of 1.9.9–1.9.16 is for translation benches.
